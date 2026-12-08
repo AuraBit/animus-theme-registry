@@ -9,8 +9,9 @@
       "license": "CC BY 4.0",
       "description": "Amber paper in daylight and purple at night, with handwritten headings and monospaced writing.",
       "sha256": "6c6573437d61c955e3c88d7e65a08dc03196e678055feb67003d4094c5f8d746",
-      "preview": "https://raw.githubusercontent.com/YahiaEng/animus-theme-registry/main/themes/amber-desk/preview.png",
-      "download": "https://github.com/YahiaEng/animus-theme-registry/releases/download/amber-desk-v1.0.1/amber-desk-1.0.1.zip"
+      "preview": "https://raw.githubusercontent.com/AuraBit/animus-theme-registry/main/themes/amber-desk/preview.png",
+      "download": "https://github.com/AuraBit/animus-theme-registry/releases/download/amber-desk-v1.0.1/amber-desk-1.0.1.zip",
+      "release": "https://github.com/AuraBit/animus-theme-registry/releases/tag/amber-desk-v1.0.1"
     }
   ]
 }

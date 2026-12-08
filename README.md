@@ -1,17 +1,14 @@
 # Animus theme registry
 
-This repository hosts the reviewed theme index used by **Animus → Settings → Themes → Community catalog**.
+This repository hosts the reviewed theme catalog for **Animus → Settings → Themes → Community catalog**.
 
 ## Submit or update a theme
 
-1. Give the pack a unique lowercase ID and include both appearances and all asset licenses. Use the same ID across releases.
-2. Export the ZIP and try installing it locally. Check the appearance in the library, editor, and reader.
-3. Publish the ZIP as an asset on a versioned public GitHub release. Leave older release assets available and upload a new asset for each version.
-4. Open a pull request to update `catalog.json`. Include a PNG or WebP preview, the license and attribution, the release URL, and the ZIP's lowercase SHA-256. The manifest and catalog entry must agree on ID, name, author, version, and license.
+1. Choose a stable lowercase ID. Include both appearances and the license and attribution for any bundled assets.
+2. Edit the theme source files externally and package them as described in [Theme packs](THEMES.md). Install the ZIP through **Settings → Themes → Import ZIP** and check the library, editor and reader in both appearances.
+3. Publish the ZIP as an asset on a versioned public GitHub release. Upload a new asset for each version and keep older releases available.
+4. Open a pull request updating `catalog.json`. Include the release page (`release`), direct ZIP asset URL (`download`), lowercase SHA-256 (`sha256`), license and PNG or WebP preview. Follow the [Amber Desk entry](catalog.json) for the other fields. Match the ZIP manifest's ID, name, author, version and license.
 
-Maintainers check each submission's files, licenses, preview, and checksum before merging. Animus downloads releases only after the user selects a theme and installs or updates it only after confirmation.
+Maintainers check the ZIP contents, licenses, preview and checksum before merging. Animus installs or updates only after the user confirms.
 
-The sample below shows the ZIP layout and style roles.
-
-- [Amber Desk sample](https://github.com/YahiaEng/animus-theme-registry/releases/tag/amber-desk-v1.0.1)
-- [Theme format](THEMES.md)
+[Amber Desk sample release](https://github.com/AuraBit/animus-theme-registry/releases/tag/amber-desk-v1.0.1)
